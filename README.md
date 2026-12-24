@@ -46,8 +46,8 @@
 - **Memory:** 1GB (2GB for cleaner experience)
 ### Installation & Setup
 
-1. **Download the .APK File from MediaFire**
-   ### [MediaFire Download](https://www.mediafire.com/file/6ywulnayn5nqkxs/SpringPod.apk/file)
+1. **Download the .APK File from Releases**
+   ### [Springpod 3.0.1](https://www.mediafire.com/file/6ywulnayn5nqkxs/SpringPod.apk/file)
 2. **Run the .APK file**
- >accept any warnings that are presented, the code is open source. If you feel as if you need to you can look through the code to make sure there is nothing malicious.
+ >accept any warnings that are presented, the code is open source. If you feel as if you need to you can look through the code to make sure there is nothing malicious go right ahead!
 3. **Add your songs** and enjoy SpringPod!
