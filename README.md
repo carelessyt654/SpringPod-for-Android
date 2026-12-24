@@ -47,7 +47,7 @@
 ### Installation & Setup
 
 1. **Download the .APK File from Releases**
-   ### [Springpod 3.0.1]([https://www.mediafire.com/file/6ywulnayn5nqkxs/SpringPod.apk/file](https://github.com/carelessyt654/SpringPod-for-Android/releases/tag/V3.0.0%2B)
+   ### [Springpod 3.0.1][https://github.com/carelessyt654/SpringPod-for-Android/releases/tag/V3.0.0%2B]
 3. **Run the .APK file**
  >accept any warnings that are presented, the code is open source. If you feel as if you need to you can look through the code to make sure there is nothing malicious go right ahead!
 3. **Add your songs** and enjoy SpringPod!
