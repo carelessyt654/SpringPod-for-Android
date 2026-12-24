@@ -1,0 +1,22 @@
+{
+  "id": "com.careless.springpod",
+  "name": "SpringPod",
+  "description": "SpringPod is an iPod mockup for your device running Spring Launcher! - Version 3.0.1 - iPod boot screen, live right-hand preview panel (cover art slideshow, icons and values for every menu item), click sound only when the highlight moves, hold Menu for the main menu, hold |<< / >>| to seek, with assets from Classipod.",
+  "version": "3.0.1",
+  "build": 260,
+  "minSpring": 6,
+  "genre": "Music",
+  "statusBarStyle": "hidden",
+  "prerenderedIcon": false,
+  "tallScreen": true,
+  "permissions": {
+    "network": [],
+    "badge": false
+  },
+  "screenshots": [
+    "assets/store/menu.png",
+    "assets/store/coverflow.png",
+    "assets/store/import.png"
+  ],
+  "whatsNew": "iPod boot screen (Apple logo for 3 seconds, then fades to the menu).\nRight-hand panel now previews what you highlight: album art slideshow for Music, icons and current values for Extras, Settings, Shuffle and every setting.\nClick sound only plays when the highlight actually moves.\nHold Menu to jump to the main menu; hold the rewind / fast-forward buttons to seek.\nHeader now spans the full width like the real iPod."
+}
