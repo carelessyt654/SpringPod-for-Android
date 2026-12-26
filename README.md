@@ -21,6 +21,7 @@
 - **UI Recreation:** UI elements built STRAIGHT from real iPod (6th Generation) Firmware.
 - **Audio Playback:** Background playback, Volume control, and play/pause controls.
 - **Import Audio:** Import your own music with working metadata!
+- **Custom Colors** Custom Frame/Click Wheel buttons.
 
 ---
 
